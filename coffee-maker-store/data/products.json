@@ -1,0 +1,283 @@
+[
+  {
+    "id": "duo",
+    "name": "K-Duo® Hot & Iced Single Serve & Carafe Coffee Maker (Gen 2)",
+    "price": 109.99,
+    "originalPrice": 219.99,
+    "kitPrice": 49.99,
+    "rating": 4.5,
+    "reviews": 1646,
+    "colors": [
+      "#aaa9a5",
+      "#191919"
+    ],
+    "tag": "",
+    "tagColor": "#fff",
+    "image": "images/duo.jpg",
+    "color": "Moonlight Gray",
+    "fallback": "images/duo.jpg"
+  },
+  {
+    "id": "supreme-plus",
+    "name": "K-Supreme Plus® Special Edition Single Serve Coffee Maker",
+    "price": 89.99,
+    "originalPrice": 219.99,
+    "kitPrice": 39.99,
+    "rating": 4.7,
+    "reviews": 191,
+    "colors": [
+      "#969696"
+    ],
+    "tag": "KIT DEAL: $39.99 WITH A KIT",
+    "tagColor": "#f69bb0",
+    "image": "images/supreme-plus.jpg",
+    "color": "Silver",
+    "fallback": "images/supreme-plus.jpg"
+  },
+  {
+    "id": "iced-plus",
+    "name": "K-Iced Plus® Single Serve Coffee Maker",
+    "price": 59.99,
+    "originalPrice": 149.99,
+    "kitPrice": 29.99,
+    "rating": 4.5,
+    "reviews": 390,
+    "colors": [
+      "#bcbab9",
+      "#111",
+      "#f4f4f4"
+    ],
+    "tag": "SALE – NO COUPON REQUIRED",
+    "tagColor": "#a9f3a7",
+    "image": "images/iced-plus.jpg",
+    "color": "Arctic Gray",
+    "fallback": "images/iced-plus.jpg"
+  },
+  {
+    "id": "elite",
+    "name": "Keurig® K-Elite® Single Serve Coffee Maker",
+    "price": 118.99,
+    "originalPrice": 209.99,
+    "kitPrice": 55.99,
+    "rating": 4.4,
+    "reviews": 5572,
+    "colors": [
+      "#888581",
+      "#a6acad",
+      "#bcb3a5"
+    ],
+    "tag": "$99.99 – MERRYDEALS",
+    "tagColor": "#fa9296",
+    "image": "images/elite.jpg",
+    "color": "Brushed Slate",
+    "fallback": "images/elite.jpg"
+  },
+  {
+    "id": "classic",
+    "name": "Keurig® K-Classic® Coffee Maker",
+    "price": 89.99,
+    "originalPrice": 169.99,
+    "kitPrice": 55.99,
+    "rating": 4.2,
+    "reviews": 3395,
+    "colors": [
+      "#ac223e",
+      "#333",
+      "#2410ae"
+    ],
+    "tag": "SALE – NO COUPON REQUIRED",
+    "tagColor": "#a9f3a7",
+    "image": "images/classic.jpg",
+    "color": "Rhubarb",
+    "fallback": "images/classic.jpg"
+  },
+  {
+    "id": "supreme",
+    "name": "K-Supreme® Single Serve Coffee Maker Gen 2",
+    "price": 109.99,
+    "originalPrice": 169.99,
+    "kitPrice": 29.99,
+    "rating": 4.8,
+    "reviews": 416,
+    "colors": [
+      "#111",
+      "#ccc"
+    ],
+    "tag": "15% OFF – CYBERBREWZ",
+    "tagColor": "#52eee9",
+    "image": "images/supreme.jpg",
+    "color": "Black",
+    "fallback": "images/supreme.jpg"
+  },
+  {
+    "id": "mini-plus",
+    "name": "K-Mini Plus® Single Serve Coffee Maker",
+    "price": 55,
+    "originalPrice": 119.99,
+    "kitPrice": 29.99,
+    "rating": 4.0,
+    "reviews": 2697,
+    "colors": [
+      "#29292d",
+      "#fff",
+      "#5e8697",
+      "#aaa"
+    ],
+    "tag": "SALE – NO COUPON REQUIRED",
+    "tagColor": "#a9f3a7",
+    "image": "images/mini-plus.jpg",
+    "color": "Black",
+    "fallback": "images/mini-plus.jpg"
+  },
+  {
+    "id": "mini-mate-plus",
+    "name": "K-Mini Mate® Plus Coffee Maker",
+    "price": 89.99,
+    "originalPrice": 109.99,
+    "kitPrice": 24.99,
+    "rating": 4.9,
+    "reviews": 145,
+    "colors": [
+      "#c68bcf",
+      "#000",
+      "#eeedeb"
+    ],
+    "tag": "30% OFF – CYBERBREWZ",
+    "tagColor": "#d6a2f0",
+    "image": "images/mini-mate-plus.jpg",
+    "color": "Lavender",
+    "fallback": "images/mini-mate-plus.jpg"
+  },
+  {
+    "id": "mini-mate",
+    "name": "K-Mini Mate® Coffee Maker",
+    "price": 49.99,
+    "originalPrice": 89.99,
+    "kitPrice": 19.99,
+    "rating": 4.8,
+    "reviews": 197,
+    "colors": [
+      "#25252a",
+      "#8caf9e",
+      "#bf6359",
+      "#dfc2c4",
+      "#486b8b"
+    ],
+    "tag": "SALE – NO COUPON REQUIRED",
+    "tagColor": "#a9f3a7",
+    "image": "images/mini-mate.jpg",
+    "color": "Black",
+    "fallback": "images/mini-mate.jpg"
+  },
+  {
+    "id": "slim",
+    "name": "K-Slim® Single Serve Coffee Maker",
+    "price": 79.99,
+    "originalPrice": 149.99,
+    "kitPrice": 55.99,
+    "rating": 4.1,
+    "reviews": 1783,
+    "colors": [
+      "#7195aa",
+      "#111",
+      "#fff",
+      "#a82429"
+    ],
+    "tag": "SALE – NO COUPON REQUIRED",
+    "tagColor": "#a9f3a7",
+    "image": "images/slim.jpg",
+    "color": "Storm Blue",
+    "fallback": "images/slim.jpg"
+  },
+  {
+    "id": "barista",
+    "name": "Keurig® K-Café® Barista Bar Single Serve Coffee Maker",
+    "price": 109.99,
+    "originalPrice": 139.99,
+    "kitPrice": 29.99,
+    "rating": 4.7,
+    "reviews": 282,
+    "colors": [
+      "#111"
+    ],
+    "tag": "40% OFF – CYBERBREWZ",
+    "tagColor": "#f5fa9c",
+    "image": "images/barista.jpg",
+    "color": "Black",
+    "fallback": "images/barista.jpg"
+  },
+  {
+    "id": "crema",
+    "name": "K-Crema™ High Pressure Coffee Maker",
+    "price": 219.99,
+    "originalPrice": 219.99,
+    "kitPrice": 65.99,
+    "rating": 4.5,
+    "reviews": 286,
+    "colors": [
+      "#111"
+    ],
+    "tag": "50% OFF – CYBERBREWZ",
+    "tagColor": "#f2a6ec",
+    "image": "images/crema.jpg",
+    "color": "Black",
+    "fallback": "images/crema.jpg"
+  },
+  {
+    "id": "brew-chill",
+    "name": "K-Brew + Chill™ Coffee Maker – Makes Cold Iced Coffee",
+    "price": 169.99,
+    "originalPrice": 199.99,
+    "kitPrice": 65.99,
+    "rating": 4.4,
+    "reviews": 547,
+    "colors": [
+      "#111"
+    ],
+    "tag": "20% OFF – CYBERBREWZ",
+    "tagColor": "#369ce5",
+    "image": "images/brew-chill.jpg",
+    "color": "Black",
+    "fallback": "images/brew-chill.jpg"
+  },
+  {
+    "id": "iced",
+    "name": "K-Iced® Single Serve Coffee Maker",
+    "price": 59.99,
+    "originalPrice": 129.99,
+    "kitPrice": 29.99,
+    "rating": 4.4,
+    "reviews": 551,
+    "colors": [
+      "#cbd0d1",
+      "#fff"
+    ],
+    "tag": "SALE – NO COUPON REQUIRED",
+    "tagColor": "#a9f3a7",
+    "image": "images/iced.jpg",
+    "color": "Gray",
+    "fallback": "images/iced.jpg"
+  },
+  {
+    "id": "mini",
+    "name": "K-Mini® Single Serve Coffee Maker",
+    "price": 79.99,
+    "originalPrice": 99.99,
+    "kitPrice": 29.99,
+    "rating": 4.0,
+    "reviews": 1855,
+    "colors": [
+      "#faf8f4",
+      "#252529",
+      "#abcac5",
+      "#aaa",
+      "#f7e2e5",
+      "#45564a"
+    ],
+    "tag": "25% OFF – CYBERBREWZ",
+    "tagColor": "#fa9296",
+    "image": "images/mini.jpg",
+    "color": "White",
+    "fallback": "images/mini.jpg"
+  }
+]
